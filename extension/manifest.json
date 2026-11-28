@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "BiliMash · 棱镜生物志",
+  "version": "1.0.0",
+  "description": "B 站首页与搜索页上的观察游戏。寻找棱镜生物，收录图鉴，保留视频关联。",
+  "background": {"service_worker": "background.js"},
+  "action": {"default_popup": "popup.html", "default_title": "BiliMash · 棱镜生物志"},
+  "icons": {"16": "icons/prism-16.png", "32": "icons/prism-32.png", "48": "icons/prism-48.png", "128": "icons/prism-128.png"},
+  "content_scripts": [{"matches": ["https://www.bilibili.com/*", "https://search.bilibili.com/*"], "js": ["content.js"], "run_at": "document_idle"}],
+  "web_accessible_resources": [{"resources": ["assets/models/*.glb", "assets/portraits/*.png", "assets/fx-ready/*.png", "assets/sprites/*.png", "assets/audio/*.wav", "assets/ui/*.png", "assets/journey/*.png"], "matches": ["https://www.bilibili.com/*", "https://search.bilibili.com/*"]}]
+}

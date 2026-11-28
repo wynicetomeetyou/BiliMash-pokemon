@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body {
+  width: 330px;
+  min-height: 226px;
+  margin: 0;
+  padding: 23px 24px;
+  background: linear-gradient(90deg, #14243af0, #14243a88), url('assets/ui/prism-valley.png') center/cover;
+  color: #f8f8ef;
+  font: 16px/1.5 system-ui, "Microsoft YaHei", sans-serif;
+}
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 22px; }
+.logo { width: 52px; height: 52px; }
+h1 { margin: 0; font-size: 26px; letter-spacing: .04em; }
+button { display: block; width: 100%; padding: 9px 14px; border: 0; border-radius: 6px; background: #9ce2ce; color: #0b302d; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #c2f5e5; }
+a { display: inline-block; margin: 14px 0 0; color: #ecebdd; text-underline-offset: 3px; }
+button:focus-visible, a:focus-visible { outline: 2px solid #ffcf86; outline-offset: 3px; }
+#status { margin: 9px 0 0; color: #ffdfab; font-size: 14px; }
+#status:empty { display: none; }
