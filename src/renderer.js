@@ -25,7 +25,7 @@ export class PrismRenderer{
    this.camera=new THREE.PerspectiveCamera(34,320/280,.01,100);this.camera.position.set(0,1.3,5.2);this.camera.lookAt(0,1.05,0);
    let previousFrame;this.container.dataset.renderer='3d';
    this.renderer.setAnimationLoop(time=>{if(this.stopped)return;const elapsed=previousFrame===undefined?0:Math.min((time-previousFrame)/1000,.06);previousFrame=time;this.mixer.update(elapsed);this.renderer.render(this.scene,this.camera);});
-  }catch(error){if(this.stopped)return;this.disposeGraphics();this.portrait();console.warn('[BiliMash 棱镜生物志] 3D不可用，切换同款立绘',error);}
+  }catch(error){if(this.stopped)return;this.disposeGraphics();this.portrait();console.warn('[BiliMash 宝可梦风精灵捕捉] 3D不可用，切换同款立绘',error);}
  }
  action(name){if(this.stopped||!this.mixer||!this.clips?.has(name))return;const next=this.mixer.clipAction(this.clips.get(name));if(this.currentAction===next)return;
   next.reset().setEffectiveWeight(1).play();if(this.currentAction){this.currentAction.fadeOut(.18);next.fadeIn(.18);}this.currentAction=next;this.container.dataset.clip=name;

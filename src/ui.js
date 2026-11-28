@@ -12,9 +12,9 @@ export class UI{
   this.root=this.host.attachShadow({mode:'open'});
   this.root.append(el('style',{text:css.replaceAll('__TITLE_BG__',asset('ui/prism-valley.png')).replaceAll('__ROCK_URL__',asset('fx/rocks.png'))}));
   this.start=button('开始探索','开始探索',()=>actions.toggle(),{class:'press-start'});
-  this.title=el('section',{class:'title-card','aria-label':'棱镜生物志'},
+  this.title=el('section',{class:'title-card','aria-label':'宝可梦风精灵捕捉'},
    el('img',{class:'title-logo',src:asset('ui/prism-mark.png'),alt:''}),
-   el('div',{class:'title-copy'},el('h2',{text:'棱镜生物志'}),el('p',{text:'在 B 站视频里寻找棱镜生物'})),this.start);
+   el('div',{class:'title-copy'},el('h2',{text:'宝可梦风精灵捕捉'}),el('p',{text:'在 B 站视频里寻找棱镜生物'})),this.start);
   this.menuButton=button('菜单','打开菜单',()=>this.toggleMenu(),{class:'menu-toggle','aria-expanded':'false'});
   this.menuButton.prepend(el('img',{src:asset('sprites/field-capsule.png'),alt:''}));
   this.dex=button('图鉴','图鉴 / 队伍',()=>{this.closeMenu();actions.collection();});

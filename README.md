@@ -1,4 +1,4 @@
-# BiliMash · 棱镜生物志
+# BiliMash · 宝可梦风精灵捕捉
 
 在 B 站首页和视频搜索里遇见棱镜生物，记录探索结果并挑战站点训练。
 
@@ -6,7 +6,7 @@
 
 ## 下载与安装
 
-在本仓库右侧 **Releases** 打开 `v1.0.0`，从 **Assets** 下载 `BiliMash-prism-creatures-v1.0.0.zip`。安装 ZIP 含有扩展及运行素材，解压后即可加载。GitHub 自动生成的 `Source code (zip)` 供开发使用。
+在本仓库右侧 **Releases** 打开 `v1.0.1`，从 **Assets** 下载 `BiliMash-prism-creatures-v1.0.1.zip`。安装 ZIP 含有扩展及运行素材，解压后即可加载。GitHub 自动生成的 `Source code (zip)` 供开发使用。
 
 桌面 Chrome 120 或更新版本的具体操作见 [安装与操作](安装与操作.md)。
 
